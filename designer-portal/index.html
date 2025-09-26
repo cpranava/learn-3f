@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Designer Portal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./styles.css" />
+  <!-- Fabric.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.1/fabric.js" defer></script>
+  <!-- Your app (as modules) -->
+  <script type="module" src="./js/main.js" defer></script>
+</head>
+<body>
+    <aside>
+    <h3>Designer Portal</h3>
+
+    <button id="addText">Add Text</button>
+
+    <div class="row">
+        <button id="addRect">Add Rect</button>
+        <button id="addCircle">Add Circle</button>
+    </div>
+
+    <input id="imgFile" type="file" accept="image/*" />
+
+    <div class="row">
+        <button id="bringFwd">Bring Forward</button>
+        <button id="sendBack">Send Backward</button>
+    </div>
+
+    <div class="row">
+        <button id="lock">Lock</button>
+        <button id="unlock">Unlock</button>
+    </div>
+
+    <!-- Single color input for both shapes and pencil -->
+    <div class="row">
+        <label class="inline">
+        Color:
+        <input type="color" id="colorSelector" value="#111111" />
+        </label>
+    </div>
+
+    <div class="row">
+        <button id="pencilBtn">✏️ Pencil</button>
+        <label class="inline">
+        Thickness:
+        <input type="range" id="thickness" min="1" max="50" value="3" />
+        <span id="thicknessValue">3</span> px
+        </label>
+    </div>
+    </aside>
+
+  <main>
+    <!-- 1000x700 ~ “print area” placeholder -->
+    <canvas id="c" width="1000" height="700"></canvas>
+  </main>
+</body>
+</html>
